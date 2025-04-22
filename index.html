@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calcul IMC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Calculer votre IMC</h1>
+    <form id="formIMC">
+      <label for="taille">Taille (en cm):</label>
+      <input type="number" id="taille" required><br>
+
+      <label for="poids">Poids (en kg):</label>
+      <input type="number" id="poids" required><br>
+      <label for="sexe">Sexe :</label>
+      <input type="radio" name="sexe" id="sexe">Femme<br>
+      <label for="sexe"></label>
+      <input type="radio" name="sexe" id="sexe">Homme<br>
+      <button type="submit">Calculer</button>
+    </form>
+  </div>
+  <script src="js/index.js"></script>
+</body> 
+</html>
