@@ -42,4 +42,11 @@ if (imc < 18.5) {
   - Intègre une activité physique adaptée (natation, marche, vélo…).<br>
   - Évite les régimes trop stricts qui peuvent te décourager, vise une amélioration progressive de ton hygiène de vie.
   `;
+
+  function askToreturn() {
+    if (confirm("Voulez-vous retourner pour calculer votre IMC ?")) {
+      window.location.href = "index.html";
+    }
+  }
+
 }
